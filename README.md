@@ -22,7 +22,8 @@ Bilgisayar Teknik Servis Yönetim Sistemi; teknik servis işletmelerinde müşte
 - **Veritabanı / ORM:** Entity Framework (`AppDbContext`)
 - **Yapay Zekâ:** Google Gemini API (`gemini-3.5-flash-lite`)
 
-## 🚀 Kurulum ve Çalıştırma
-1. Bu depoyu bilgisayarınıza klonlayın:
-   ```bash
-   git clone [https://github.com/KULLANICI_ADINIZ/BilgisayarTeknikServis.git](https://github.com/KULLANICI_ADINIZ/BilgisayarTeknikServis.git)
+## 🚀 Çalıştırma
+1. Visual Studio ile `.sln` çözüm dosyasını açın.
+2. Gerekli NuGet paketlerini geri yükleyin (*Restore NuGet Packages*).
+3. Yapay zekâ ön teşhis özelliğinin çalışması için `ServiceRecordForm.cs` dosyasındaki Gemini API anahtarınızı tanımlayın.
+4. **F5** tuşuna basarak uygulamayı başlatın.
